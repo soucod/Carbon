@@ -73,88 +73,113 @@ This is more than an opportunity to revisit an old MMORPG. It is a chance to pre
 
 ---
 
-## Other Projects
+## Other projects
 
-The Legend of Mir 1 is part of a wider collection of community preservation and emulation projects covering multiple generations of the Mir franchise and related MMORPGs.
+<div align="center">
+  <img src="https://www.lomcn.net/forum/data/assets/logo/favicon2019_Xf.png" width="32" alt="LOMCN">
+</div>
 
 <table align="center" width="100%">
+
   <tr>
     <td width="48" align="center" valign="top">
       <a href="https://github.com/JevLOMCN/mir1/">
-        <img src="https://raw.githubusercontent.com/JevLOMCN/mir4/main/Tools/icons/mir1.png" width="32" height="32" alt="Mir 1">
+        <img src="https://raw.githubusercontent.com/JevLOMCN/mir4/main/Tools/icons/mir1.png" width="32" height="32">
       </a>
     </td>
     <td>
-      <strong>Mir 1</strong> · <a href="https://github.com/JevLOMCN/mir1/">Project</a> · <a href="https://github.com/Suprcode/Carbon.Database">Database</a><br>
-      Remake of ActozSoft's 1997 <em>The Legend of Mir</em>.
+      <b>Mir 1</b> •
+      <a href="https://github.com/JevLOMCN/mir1/">Project</a> •
+      <a href="https://github.com/Suprcode/Carbon.Database">Database</a><br>
+      Remake of ActozSoft's 1997 <i>The Legend Of Mir 1</i>
     </td>
   </tr>
+
   <tr>
     <td width="48" align="center" valign="top">
       <a href="https://github.com/Suprcode/Crystal">
-        <img src="https://raw.githubusercontent.com/JevLOMCN/mir4/main/Tools/icons/mir2.png" width="32" height="32" alt="Mir 2">
+        <img src="https://raw.githubusercontent.com/JevLOMCN/mir4/main/Tools/icons/mir2.png" width="32" height="32">
       </a>
     </td>
     <td>
-      <strong>Mir 2</strong> · <a href="https://github.com/Suprcode/Crystal">Server</a> · <a href="https://github.com/Suprcode/Crystal.Database">Database</a> · <a href="https://github.com/Suprcode/Crystal.MapEditor">Map Editor</a><br>
-      Remake of ActozSoft / Wemade Entertainment's 1999 <em>The Legend of Mir 2</em>.
+      <b>Mir 2</b> •
+      <a href="https://github.com/Suprcode/Crystal">Project</a> •
+      <a href="https://github.com/Suprcode/Crystal.Database">Database</a> •
+      <a href="https://github.com/Suprcode/Crystal.MapEditor">Map Editor</a><br>
+      Remake of ActozSoft / Wemade Entertainment's 1999 <i>The Legend Of Mir 2</i>
     </td>
   </tr>
+
   <tr>
     <td width="48" align="center" valign="top">
       <a href="https://github.com/Suprcode/Zircon">
-        <img src="https://raw.githubusercontent.com/JevLOMCN/mir4/main/Tools/icons/mir3.png" width="32" height="32" alt="Mir 3">
+        <img src="https://raw.githubusercontent.com/JevLOMCN/mir4/main/Tools/icons/mir3.png" width="32" height="32">
       </a>
     </td>
     <td>
-      <strong>Mir 3</strong> · <a href="https://github.com/Suprcode/Zircon">Server</a> · <a href="https://mirfiles.com/resources/mir3/zircon/Database.7z">Database</a> · <a href="https://www.lomcn.net/forum/threads/map-editor.109317/">Map Editor</a><br>
-      Remake of Wemade Entertainment's 2003 <em>The Legend of Mir 3</em>.
+      <b>Mir 3</b> •
+      <a href="https://github.com/Suprcode/Zircon">Project</a> •
+      <a href="https://mirfiles.com/resources/mir3/zircon/Database.7z">Database</a> •
+      <a href="https://www.lomcn.net/forum/threads/map-editor.109317/">Map Editor</a><br>
+      Remake of Wemade Entertainment's 2003 <i>The Legend Of Mir 3</i>
     </td>
   </tr>
+
   <tr>
     <td width="48" align="center" valign="top">
       <a href="https://www.lomcn.net/forum/forums/woool-development-project-onyx.857/">
-        <img src="https://raw.githubusercontent.com/JevLOMCN/mir4/main/Tools/icons/woool.png" width="32" height="32" alt="WoOOL">
+        <img src="https://raw.githubusercontent.com/JevLOMCN/mir4/main/Tools/icons/woool.png" width="32" height="32">
       </a>
     </td>
     <td>
-      <strong>WoOOL</strong> · <a href="https://www.lomcn.net/forum/forums/woool-development-project-onyx.857/">Project</a> · <a href="https://www.lomcn.net/forum/threads/nmp-viewer-editor.114580">Map Editor</a><br>
-      Remake of Shanda Games (now Shengqu Games)' 2003 <em>The World of Legend</em>.
+      <b>WoOOL</b> •
+      <a href="https://www.lomcn.net/forum/forums/woool-development-project-onyx.857/">Project</a> •
+      <a href="https://www.lomcn.net/forum/threads/nmp-viewer-editor.114580">Map Editor</a><br>
+      Remake of Shanda Games' (Shengqu Games) 2003 <i>The World Of Legend</i>
     </td>
   </tr>
+
   <tr>
     <td width="48" align="center" valign="top">
       <a href="https://github.com/mir-ethernity/mir-eternal">
-        <img src="https://raw.githubusercontent.com/JevLOMCN/mir4/main/Tools/icons/mir3d.png" width="32" height="32" alt="Mir 3D">
+        <img src="https://raw.githubusercontent.com/JevLOMCN/mir4/main/Tools/icons/mir3d.png" width="32" height="32">
       </a>
     </td>
     <td>
-      <strong>Mir 3D / Legend Eternal</strong> · <a href="https://github.com/mir-ethernity/mir-eternal">Moon Spirit</a> · <a href="https://github.com/JevLOMCN/Eternal-Legend">Holy Cow</a> · <a href="https://github.com/JevLOMCN/CQYH">Official Source</a><br>
-      Community emulation projects and original source preservation for Shanda Games' 2016 <em>Legend Eternal</em>.
+      <b>Mir 3D</b> •
+      <a href="https://github.com/JevLOMCN/CQYH">Project</a><br> •
+      Remake of Shanda Games' 2016 <i>Legend Eternal</i>
     </td>
   </tr>
+
   <tr>
     <td width="48" align="center" valign="top">
       <a href="https://github.com/JevLOMCN/mir4">
-        <img src="https://raw.githubusercontent.com/JevLOMCN/mir4/main/Tools/icons/mir4.png" width="32" height="32" alt="Mir 4">
+        <img src="https://raw.githubusercontent.com/JevLOMCN/mir4/main/Tools/icons/mir4.png" width="32" height="32">
       </a>
     </td>
     <td>
-      <strong>Mir 4</strong> · <a href="https://github.com/JevLOMCN/mir4">Project</a><br>
-      Community server implementation and development for Wemade Entertainment's 2021 <em>Mir 4</em>.
+      <b>Mir 4</b> •
+      <a href="https://github.com/JevLOMCN/mir4">Project</a><br>
+      Remake of Wemade Entertainment's 2021 <i>Mir 4</i>
     </td>
   </tr>
+
   <tr>
     <td width="48" align="center" valign="top">
-      <a href="https://github.com/JevLOMCN/mir5-private">
-        <img src="https://raw.githubusercontent.com/JevLOMCN/mir4/main/Tools/icons/mir5.png" width="32" height="32" alt="Mir 5">
+      <a href="https://mirfiles.co.uk/resources/mir2/users/Jev/Mir%205/Leaks/">
+        <img src="https://raw.githubusercontent.com/JevLOMCN/mir4/main/Tools/icons/mir5.png" width="32" height="32">
       </a>
     </td>
     <td>
-      <strong>Mir 5</strong> · <a href="https://github.com/JevLOMCN/mir5-private">Development Project</a> · <a href="https://mirfiles.co.uk/resources/mir2/users/Jev/Mir%205/Leaks/">Archived Files</a> · <a href="https://mirfiles.co.uk/resources/mir2/users/Jev/Mir%205/Leaks/Mir5%20Alpha%202.mkv">Gameplay Video (24 min)</a><br>
-      Research and development relating to the unreleased <em>Mir 5</em>, including archived client and server builds, development materials, and historical research resources.
+      <b>Mir 5</b> •
+      <a href="https://github.com/JevLOMCN/DarkSteel">Project</a> •
+      <a href="https://mirfiles.co.uk/resources/mir2/users/Jev/Mir%205/Leaks/">Leaked Files</a> •
+      <a href="https://mirfiles.co.uk/resources/mir2/users/Jev/Mir%205/Leaks/Mir5%20Alpha%202.mkv">Gameplay Video (24m)</a><br>
+      Remake of Wemade Entertainment's unreleased <i>Mir 5</i>
     </td>
   </tr>
+
 </table>
 
 ---
